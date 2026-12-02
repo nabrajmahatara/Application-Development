@@ -1,0 +1,15 @@
+How to install dotnet
+ 1. Install .net sdk from https://dotnet.microsoft.com/en-us/download and continue through the install procedure
+2. Once the installation is complete you can verify installation by running following command on terminal
+dotnet --version
+3. now let's run c# code from vs code
+4. Install c# dev kit extension
+5. creating a new console app 
+dotnet new console -n <ProjectName>
+6. cd <name of the project> and run using dotnet run command
+7. you can also directly create a file and run the program without creating a project in dotnet 10
+eg: First.cs
+Console.WriteLine("Hello C# 10");
+and run as 
+dotnet run First.cs
+https://securetext.cloud/dotnet                         

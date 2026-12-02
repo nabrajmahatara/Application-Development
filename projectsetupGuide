@@ -1,0 +1,4 @@
+How to create project dotnet
+dotnet new console -n HelloDipang
+cd HelloDipang 
+ dotnet run
