@@ -1,0 +1,34 @@
+<Solution>
+  <Folder Name="/Tutorial/" />
+  <Folder Name="/Tutorial/week1/">
+    <Project Path="Tutorial/week1/HelloDipang/HelloDipang.csproj" />
+    <Project Path="Tutorial/week1/HelloNabrajMahatara/HelloNabrajMahatara.csproj" />
+  </Folder>
+  <Folder Name="/Tutorial/week2/">
+    <Project Path="Tutorial/week2/CSharpBasics/CSharpBasics.csproj" />
+  </Folder>
+  <Folder Name="/Tutorial/week3/" />
+  <Folder Name="/Tutorial/week3/ControlFlowandErrorHandling/">
+    <Project Path="Tutorial/week3/ControlFlowandErrorHandling/ControlFlowandErrorHandling/ControlFlowandErrorHandling.csproj" />
+  </Folder>
+  <Folder Name="/Tutorial/week4/">
+    <Project Path="Tutorial/week4/classconstructors/classconstructors.csproj" />
+  </Folder>
+  <Folder Name="/Tutorial/week5/">
+    <Project Path="Tutorial/week5/OOP/OOP.csproj" />
+  </Folder>
+  <Folder Name="/Workshop/" />
+  <Folder Name="/Workshop/week1/">
+    <Project Path="Workshop/week1/StudentProfile/StudentProfile.csproj" />
+  </Folder>
+  <Folder Name="/Workshop/week3/" />
+  <Folder Name="/Workshop/week3/operatorcontrolfloanderrorhandling/">
+    <Project Path="Workshop/week3/operatorcontrolfloanderrorhandling/operatorcontrolfloanderrorhandling/operatorcontrolfloanderrorhandling.csproj" />
+  </Folder>
+  <Folder Name="/Workshop/week4/">
+    <Project Path="Workshop/week4/week4workshop/week4workshop.csproj" />
+  </Folder>
+  <Folder Name="/Workshop/week5/">
+    <Project Path="Workshop/week5/oops/oops.csproj" />
+  </Folder>
+</Solution>
