@@ -1,0 +1,121 @@
+﻿@page "/monkeys"
+
+<div class="container">
+    <div class="page-banner">
+        <h1 class="fw-bold mb-1">🐒 Monkeys</h1>
+        <p class="mb-0 opacity-75">@monkeys.Count monkeys from around the world</p>
+    </div>
+
+    @if (monkeys.Count == 0)
+    {
+        <div class="alert alert-warning text-center">No monkeys found</div>
+    }
+    else
+    {
+        <div class="row g-4">
+            @foreach (var monkey in monkeys)
+            {
+                <div class="col-sm-6 col-lg-4">
+                    <div class="card hover-card h-100">
+                        <img src="@monkey.Image" alt="@monkey.Name" class="card-img-top monkey-photo" />
+                        <div class="card-body text-center">
+                            <h5 class="card-title fw-bold">@monkey.Name</h5>
+                            <span class="badge rounded-pill text-bg-light border px-3 py-2">📍 @monkey.Location</span>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    }
+</div>
+
+@code {
+    private List<Monkey> monkeys = new()
+    {
+        new Monkey
+        {
+            Name = "Baboon",
+            Location = "Africa & Asia",
+            Image = "https://raw.githubusercontent.com/jamesmontemagno/app-monkeys/master/baboon.jpg"
+        },
+        new Monkey
+        {
+            Name = "Capuchin Monkey",
+            Location = "Central & South America",
+            Image = "https://raw.githubusercontent.com/jamesmontemagno/app-monkeys/master/capuchin.jpg"
+        },
+        new Monkey
+        {
+            Name = "Blue Monkey",
+            Location = "Central and East Africa",
+            Image = "https://raw.githubusercontent.com/jamesmontemagno/app-monkeys/master/bluemonkey.jpg"
+        },
+        new Monkey
+        {
+            Name = "Squirrel Monkey",
+            Location = "Central & South America",
+            Image = "https://raw.githubusercontent.com/jamesmontemagno/app-monkeys/master/saimiri.jpg"
+        },
+        new Monkey
+        {
+            Name = "Golden Lion Tamarin",
+            Location = "Brazil",
+            Image = "https://raw.githubusercontent.com/jamesmontemagno/app-monkeys/master/tamarin.jpg"
+        },
+        new Monkey
+        {
+            Name = "Howler Monkey",
+            Location = "South America",
+            Image = "https://raw.githubusercontent.com/jamesmontemagno/app-monkeys/master/alouatta.jpg"
+        },
+        new Monkey
+        {
+            Name = "Japanese Macaque",
+            Location = "Japan",
+            Image = "https://raw.githubusercontent.com/jamesmontemagno/app-monkeys/master/macasa.jpg"
+        },
+        new Monkey
+        {
+            Name = "Mandrill",
+            Location = "Southern Cameroon, Gabon, and Congo",
+            Image = "https://raw.githubusercontent.com/jamesmontemagno/app-monkeys/master/mandrill.jpg"
+        },
+        new Monkey
+        {
+            Name = "Proboscis Monkey",
+            Location = "Borneo",
+            Image = "https://raw.githubusercontent.com/jamesmontemagno/app-monkeys/master/borneo.jpg"
+        },
+        new Monkey
+        {
+            Name = "Sebastian",
+            Location = "Seattle",
+            Image = "https://raw.githubusercontent.com/jamesmontemagno/app-monkeys/master/sebastian.jpg"
+        },
+        new Monkey
+        {
+            Name = "Henry",
+            Location = "Phoenix",
+            Image = "https://raw.githubusercontent.com/jamesmontemagno/app-monkeys/master/henry.jpg"
+        },
+        new Monkey
+        {
+            Name = "Red-shanked Douc",
+            Location = "Vietnam",
+            Image = "https://raw.githubusercontent.com/jamesmontemagno/app-monkeys/master/douc.jpg"
+        },
+        new Monkey
+        {
+            Name = "Mooch",
+            Location = "Seattle",
+            Image = "https://raw.githubusercontent.com/jamesmontemagno/app-monkeys/master/Mooch.PNG"
+        }
+    };
+
+    private class Monkey
+    {
+        public string Name { get; set; } = "";
+        public string Location { get; set; } = "";
+        public string Image { get; set; } = "";
+    }
+}

@@ -31,4 +31,5 @@
   <Folder Name="/Workshop/week5/">
     <Project Path="Workshop/week5/oops/oops.csproj" />
   </Folder>
+  <Project Path="MauiAppweek7/MauiAppweek7.csproj" />
 </Solution>

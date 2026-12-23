@@ -1,0 +1,32 @@
+﻿@page "/"
+
+<div class="container">
+    <div class="page-banner">
+        <h1 class="fw-bold">Hello, I'm Nabraj! 👋</h1>
+        <p class="lead mb-0">c# .NET MAUI Blazor Hybrid App</p>
+    </div>
+
+    <div class="row g-3">
+        @foreach (var item in pages)
+        {
+            <div class="col-md-4">
+                <a href="@item.Url" class="card h-100 shadow-sm border-0 text-decoration-none text-dark">
+                    <div class="card-body text-center">
+                        <div class="fs-1">@item.Icon</div>
+                        <h5 class="card-title mt-2">@item.Title</h5>
+                        <p class="card-text text-muted small">@item.Description</p>
+                    </div>
+                </a>
+            </div>
+        }
+    </div>
+</div>
+
+@code {
+    private (string Url, string Icon, string Title, string Description)[] pages =
+    {
+        ("intro", "🏫", "Intro Page", "About my college"),
+        ("profile", "🧑‍🎓", "Profile", "Student profile using variables"),
+        ("monkeys", "🐒", "Monkeys", "Monkey cards with @foreach and @if")
+    };
+}
